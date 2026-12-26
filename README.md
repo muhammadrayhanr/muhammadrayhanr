@@ -58,7 +58,12 @@ I'm open to collaborations, volunteer work and pro bono consulting. The fastest 
 
 ## GitHub activity
 
-<p>
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=muhammadrayhanr&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=17150f&title_color=ffc531&icon_color=ffc531&text_color=f3efe3" alt="GitHub stats for muhammadrayhanr" />
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muhammadrayhanr&layout=compact&langs_count=8&hide_border=true&bg_color=17150f&title_color=ffc531&text_color=f3efe3" alt="Most used languages" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammadrayhanr/muhammadrayhanr/output/pacman-contribution-graph-dark.svg" />
+<img width="100%" src="https://raw.githubusercontent.com/muhammadrayhanr/muhammadrayhanr/output/pacman-contribution-graph.svg" alt="Animated Pac-Man game played on my GitHub contribution graph" />
+</picture>
+
+<p align="center">
+<img width="52%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=muhammadrayhanr&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=17150f&title_color=ffc531&icon_color=ffc531&text_color=f3efe3" alt="GitHub stats for muhammadrayhanr" />
+<img width="43%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muhammadrayhanr&layout=compact&langs_count=8&hide_border=true&bg_color=17150f&title_color=ffc531&text_color=f3efe3" alt="Most used languages" />
 </p>
