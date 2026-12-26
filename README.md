@@ -1,51 +1,64 @@
-![Muhammad Rayhan Rohadi Banner](https://raw.githubusercontent.com/muhammadrayhanr/muhammadrayhanr/main/assets/banner-profile.png)
+<img src="./assets/hero.svg" width="100%" alt="Rayhan Rohadi, front-end developer in Jakarta, Indonesia" />
 
-<img alt="Hand Wave" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hey there! I'm Rayhan</h2>
+I build responsive web apps with React, Next.js and TypeScript. I hold a degree in Information Systems from Universitas Trilogi, and when I'm not writing code I'm usually reading a novel.
 
-### 👨🏻‍💻 &nbsp;About Me
+I'm open to collaborations, volunteer work and pro bono consulting. The fastest way to reach me is [email](mailto:mrayhanr4869@gmail.com).
 
-💡 &nbsp;I like to explore new technologies and develop websites.\
-🎓 &nbsp;I'm currently studying Information System at the University of Trilogy.\
-🌱 &nbsp;I'm on track for learning more about Augmented Reality, Data Analyst, and System Design.\
-✍️ &nbsp;In my free time, I read novel as hobbies.\
-💬 &nbsp;Feel free to reach out to me for pro bono consulting and volunteering, or just for some interesting discussion.\
-✉️ &nbsp;You can shoot me an email at mrayhanr4869@gmail.com! I'll try to respond as soon as I can.\
-📄 &nbsp;Please have a look at my [Portofolio](https://mrayhanr.my.id/) for more details about me. I'm open to feedback and suggestions!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-17150f?style=for-the-badge)](https://linkedin.com/in/mrayhanr4869)
+[![Email](https://img.shields.io/badge/Email-17150f?style=for-the-badge&logo=gmail&logoColor=ffc531)](mailto:mrayhanr4869@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-17150f?style=for-the-badge&logo=instagram&logoColor=ffc531)](https://instagram.com/mrayhanrohadi)
+[![Facebook](https://img.shields.io/badge/Facebook-17150f?style=for-the-badge&logo=facebook&logoColor=ffc531)](https://facebook.com/boy314)
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/> <br/>
+## Projects you can try
 
-### 🛠 &nbsp;Tech Stack
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://borrow-book-library.vercel.app"><img src="https://raw.githubusercontent.com/muhammadrayhanr/minimalist-portofolio/main/public/assets/book-wise.png" alt="BookWise screenshot" /></a>
+<h3>BookWise</h3>
+<p>A university library where students sign up and borrow books, with an admin area for managing the collection.</p>
+<p><code>Next.js</code> <code>PostgreSQL</code> <code>Drizzle</code></p>
+<p><a href="https://borrow-book-library.vercel.app">Live demo</a> · <a href="https://github.com/muhammadrayhanr/university-library">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://chat-santai.vercel.app"><img src="https://raw.githubusercontent.com/muhammadrayhanr/minimalist-portofolio/main/public/assets/sant-ai.png" alt="SantAI screenshot" /></a>
+<h3>SantAI</h3>
+<p>A chat app on the Gemini API that accepts text and images and keeps your history in the browser.</p>
+<p><code>Next.js</code> <code>Gemini API</code> <code>Tailwind CSS</code></p>
+<p><a href="https://chat-santai.vercel.app">Live demo</a> · <a href="https://github.com/muhammadrayhanr/gemini-ai">Code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dicoding-forum-mrayhanr.vercel.app"><img src="https://raw.githubusercontent.com/muhammadrayhanr/minimalist-portofolio/main/public/assets/dicoding-forum.png" alt="Dicoding Forum screenshot" /></a>
+<h3>Dicoding Forum</h3>
+<p>A discussion forum with threads, voting, a leaderboard, and unit and end-to-end tests. My final project at Dicoding.</p>
+<p><code>React</code> <code>Redux Toolkit</code> <code>Cypress</code></p>
+<p><a href="https://dicoding-forum-mrayhanr.vercel.app">Live demo</a> · <a href="https://github.com/muhammadrayhanr/dicoding-forum">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://maribaca.vercel.app"><img src="https://raw.githubusercontent.com/muhammadrayhanr/minimalist-portofolio/main/public/assets/maribaca.png" alt="MariBaca screenshot" /></a>
+<h3>MariBaca</h3>
+<p>A free e-book reading site, built with a team as our final project at Skilvul.</p>
+<p><code>React</code> <code>Redux Toolkit</code> <code>Bootstrap</code></p>
+<p><a href="https://maribaca.vercel.app">Live demo</a> · <a href="https://github.com/FE-16-MariBaca/Capstone">Code</a></p>
+</td>
+</tr>
+</table>
 
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Next.js](https://img.shields.io/badge/-Next.js-05122A?style=flat&logo=next.js)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Tailwind](https://img.shields.io/badge/-Tailwind-05122A?style=flat&logo=tailwind)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)\
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Bun](https://img.shields.io/badge/-Bun-05122A?style=flat&logo=bun)&nbsp;
+## What I work with
 
+| | |
+|---|---|
+| **Languages** | TypeScript, JavaScript, HTML, CSS |
+| **Front end** | React, Next.js, Tailwind CSS, Bootstrap |
+| **State and data** | Redux Toolkit, Zustand, TanStack Query |
+| **Back end** | Node.js, PostgreSQL, Drizzle ORM |
+| **Testing and tools** | Cypress, Git, Bun, VS Code |
 
-### ⚙️ &nbsp;GitHub Analytics
+## GitHub activity
 
-<p align="center">
-<a href="https://github.com/muhammadrayhanr">
-  <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=muhammadrayhanr&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muhammadrayhanr&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
-
-### 🤝🏻 &nbsp;Connect with Me
-
-<p align="center">
-<a href="https://mrayhanr.my.id/"><img src="https://img.shields.io/badge/-Website-3423A6?style=flat&logo=Google-Chrome&logoColor=white"/></a>
-<a href="https://linkedin.com/in/mrayhanr4869"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:mrayhanr4869@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://instagram.com/mrayhanrohadi"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://facebook.com/boy314"><img src="https://img.shields.io/badge/-Facebook-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
+<p>
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=muhammadrayhanr&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=17150f&title_color=ffc531&icon_color=ffc531&text_color=f3efe3" alt="GitHub stats for muhammadrayhanr" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=muhammadrayhanr&layout=compact&langs_count=8&hide_border=true&bg_color=17150f&title_color=ffc531&text_color=f3efe3" alt="Most used languages" />
 </p>
