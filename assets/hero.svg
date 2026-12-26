@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" role="img" aria-label="Rayhan Rohadi, front-end developer in Jakarta, Indonesia">
+<style>
+text{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#17150f}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
+.t{fill:#fff}.k{fill:#ffc531}
+.s{opacity:0;animation:s 9s infinite}
+.b{animation-delay:3s}.c{animation-delay:6s}
+.p{animation:p 9s infinite cubic-bezier(.6,0,.2,1)}
+@keyframes s{0%,3%{opacity:0}6%,31%{opacity:1}34%,100%{opacity:0}}
+@keyframes p{0%,28%{transform:translate(770px,150px)}36%,61%{transform:translate(500px,234px)}69%,94%{transform:translate(400px,316px)}100%{transform:translate(770px,150px)}}
+@media (prefers-reduced-motion:reduce){.s,.p{animation:none}.a{opacity:1}.p{transform:translate(770px,150px)}}
+</style>
+<rect width="1000" height="380" rx="14" fill="#ffc531"/>
+<text x="56" y="172" font-size="124" font-weight="800" textLength="850" lengthAdjust="spacingAndGlyphs">Rayhan Rohadi</text>
+<text x="60" y="244" font-size="32" font-weight="500" textLength="590" lengthAdjust="spacingAndGlyphs">Front-end developer in Jakarta, Indonesia</text>
+<g fill="#17150f"><rect x="60" y="284" width="104" height="44" rx="6"/><rect x="176" y="284" width="118" height="44" rx="6"/><rect x="306" y="284" width="150" height="44" rx="6"/></g>
+<g font-size="20" font-weight="600" text-anchor="middle"><text class="k" x="112" y="313">React</text><text class="k" x="235" y="313">Next.js</text><text class="k" x="381" y="313">TypeScript</text></g>
+<g class="s a"><path d="M36 58H926V200H36ZM52 74V184H910V74Z" fill="#f2762e" fill-opacity=".55" fill-rule="evenodd"/><rect x="52" y="74" width="858" height="110" fill="#2f6bff" fill-opacity=".3"/><rect x="36" y="16" width="190" height="32" rx="4" fill="#17150f"/><text class="m t" x="48" y="37">h1.name 858 × 110</text></g>
+<g class="s b"><rect x="52" y="208" width="606" height="50" fill="#2f6bff" fill-opacity=".3"/><rect x="674" y="217" width="172" height="32" rx="4" fill="#17150f"/><text class="m t" x="686" y="238">p.role 606 × 50</text></g>
+<g class="s c"><path d="M48 272H468V340H48ZM60 284V328H456V284Z" fill="#23a55a" fill-opacity=".6" fill-rule="evenodd"/><path d="M164 284h12v44h-12zM294 284h12v44h-12z" fill="#8b3dff" fill-opacity=".6"/><rect x="484" y="290" width="190" height="32" rx="4" fill="#17150f"/><text class="m t" x="496" y="311">ul.stack 396 × 44</text></g>
+<path class="p" d="M0 0V25L6 19.5L10.5 29L15 27L10.5 17.5H19Z" fill="#17150f" stroke="#fff" stroke-width="2"/>
+</svg>
