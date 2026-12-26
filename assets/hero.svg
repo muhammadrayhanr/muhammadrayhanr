@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" role="img" aria-label="Rayhan Rohadi, front-end developer in Jakarta, Indonesia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" role="img" aria-label="M Rayhan Rohadi, front-end developer in Jakarta, Indonesia">
 <style>
 text{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#17150f}
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px}
@@ -11,7 +11,7 @@ text{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;fill:#17
 @media (prefers-reduced-motion:reduce){.s,.p{animation:none}.a{opacity:1}.p{transform:translate(770px,150px)}}
 </style>
 <rect width="1000" height="380" rx="14" fill="#ffc531"/>
-<text x="56" y="172" font-size="124" font-weight="800" textLength="850" lengthAdjust="spacingAndGlyphs">Rayhan Rohadi</text>
+<text x="56" y="167" font-size="107" font-weight="800" textLength="850" lengthAdjust="spacingAndGlyphs">M Rayhan Rohadi</text>
 <text x="60" y="244" font-size="32" font-weight="500" textLength="590" lengthAdjust="spacingAndGlyphs">Front-end developer in Jakarta, Indonesia</text>
 <g fill="#17150f"><rect x="60" y="284" width="104" height="44" rx="6"/><rect x="176" y="284" width="118" height="44" rx="6"/><rect x="306" y="284" width="150" height="44" rx="6"/></g>
 <g font-size="20" font-weight="600" text-anchor="middle"><text class="k" x="112" y="313">React</text><text class="k" x="235" y="313">Next.js</text><text class="k" x="381" y="313">TypeScript</text></g>
