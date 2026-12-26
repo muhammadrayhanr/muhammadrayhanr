@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Rayhan Rohadi, front-end developer in Jakarta, Indonesia" />
+<img src="./assets/hero.svg" width="100%" alt="M Rayhan Rohadi, front-end developer in Jakarta, Indonesia" />
 
 I build responsive web apps with React, Next.js and TypeScript. I hold a degree in Information Systems from Universitas Trilogi, and when I'm not writing code I'm usually reading a novel.
 
